@@ -1,4 +1,4 @@
-module.exports = {
+export default {
   stories: ['../examples/**/*.stories.@(tsx)'],
   addons: ['@storybook/addon-links'],
   framework: {
@@ -10,7 +10,7 @@ module.exports = {
     config.module.rules.push({
       test: /\.tsx?$/,
       exclude: /node_modules/,
-      use: require.resolve('babel-loader'),
+      use: 'babel-loader',
     });
     return config;
   },
