@@ -2,6 +2,10 @@ on:
   push:
     branches:
       - master
+# Let the active Pages deployment finish before running the next workflow.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 permissions:
   contents: read
   pages: read
